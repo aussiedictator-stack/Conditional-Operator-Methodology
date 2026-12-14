@@ -1,0 +1,6 @@
+Adamson Conditional Operator Methodology (adamson-ibt)
+Copyright (c) 2026 Greg Adamson, Adamson Research Institute.
+Source-available, not an OSI open-source licence.
+See LICENSE.txt and COMMERCIAL-LICENSE.md.
+AI-assisted implementation; rights asserted only to the extent they subsist.
+No claim of exclusive ownership of conditional logic or mathematics.

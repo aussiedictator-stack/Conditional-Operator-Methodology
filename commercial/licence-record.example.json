@@ -1,0 +1,23 @@
+{
+  "example_only": true,
+  "licence_id": "FIXTURE-NOT-VALID",
+  "legal_entity": null,
+  "authorised_licensor": null,
+  "agreement_reference": null,
+  "product": "adamson-ibt",
+  "versions": [
+    "1.0.0"
+  ],
+  "seat_count": 0,
+  "roster_reference": null,
+  "organisation_size": null,
+  "sector": null,
+  "deployment": null,
+  "annual_fee_aud": null,
+  "tax_aud": null,
+  "starts_on": null,
+  "expires_on_exclusive": null,
+  "executed_agreement": false,
+  "payment_confirmed": false,
+  "status": "NOT_ISSUED"
+}

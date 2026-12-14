@@ -1,0 +1,2 @@
+include LICENSE.txt NOTICE.txt COMMERCIAL-LICENSE.md README.md CITATION.cff
+recursive-include adamson_ibt *.json

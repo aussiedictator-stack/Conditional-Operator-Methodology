@@ -1,0 +1,46 @@
+Adamson Conditional Operator Methodology - Source-Available Licence 1.0
+Copyright (c) 2026 Greg Adamson, Adamson Research Institute, to the extent
+copyright subsists and is owned or controlled by the licensor.
+
+1. Covered material. This licence applies to the source code, examples and
+documentation distributed with this notice, except separately identified
+third-party material. It does not claim exclusive rights in mathematical
+ideas, methods, independently created implementations or public-domain material.
+
+2. Free permission. An individual student may copy, install, execute, study
+and modify the covered material without charge for personal education,
+coursework and non-commercial research. An independent individual researcher
+may do the same for personal non-commercial research. These permissions are
+non-exclusive, worldwide and without a fixed end date, subject to this licence.
+Students may submit necessary copies to their educators for assessment;
+educators may inspect those submissions solely for assessment.
+
+3. Conditions. Retain copyright and licence notices in permitted copies
+and clearly identify modifications. No commercial use, use on behalf of an
+employer or institutional operational use is granted by clause 2. Public
+viewing and forking via GitHub remain subject to GitHub's terms. No additional
+right to redistribute, sublicense, host for third parties or distribute an
+embedded product is granted except by separate written agreement or law.
+
+4. Paid use. Commercial, government and other institutional use requires
+a separate written licence unless expressly permitted above or by law.
+The standard commercial model is per named individual per twelve months,
+with scope and fees determined by organisation size and deployment.
+A separate written agreement may establish alternative arrangements.
+Downloading, installing, estimating a fee or paying without an accepted
+agreement does not by itself grant commercial rights.
+
+5. No endorsement. Attribution is not endorsement. No trademark, patent
+or third-party rights are granted by this licence.
+
+6. Disclaimer. To the extent permitted by law, the material is provided
+as is, without warranties of fitness, performance or safety. It is a
+research/reference library and not a certified security, legal or AI safety
+system. Users must independently validate their integrations. No provision
+excludes or limits any rights, guarantees or remedies that cannot lawfully
+be excluded or limited.
+
+7. All other rights are reserved. The licence does not restrict uses
+permitted independently by applicable law. The free permissions continue
+for compliant use of the version received. A material breach terminates
+the permission for that use unless cured or reinstated by the licensor.

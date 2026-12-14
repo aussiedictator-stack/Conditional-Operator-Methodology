@@ -1,0 +1,184 @@
+[
+  {
+    "id": 1,
+    "group": "operators",
+    "title": "IF - branch applicability",
+    "file": "examples/ex_001_if.py",
+    "module": "examples.ex_001_if"
+  },
+  {
+    "id": 2,
+    "group": "operators",
+    "title": "WHEN - temporal window",
+    "file": "examples/ex_002_when.py",
+    "module": "examples.ex_002_when"
+  },
+  {
+    "id": 3,
+    "group": "operators",
+    "title": "BECAUSE - evidence provenance",
+    "file": "examples/ex_003_because.py",
+    "module": "examples.ex_003_because"
+  },
+  {
+    "id": 4,
+    "group": "operators",
+    "title": "ONLY_IF - prerequisite",
+    "file": "examples/ex_004_only_if.py",
+    "module": "examples.ex_004_only_if"
+  },
+  {
+    "id": 5,
+    "group": "operators",
+    "title": "UNLESS - applicability exception",
+    "file": "examples/ex_005_unless.py",
+    "module": "examples.ex_005_unless"
+  },
+  {
+    "id": 6,
+    "group": "operators",
+    "title": "EXCEPT - jurisdiction exclusion",
+    "file": "examples/ex_006_except.py",
+    "module": "examples.ex_006_except"
+  },
+  {
+    "id": 7,
+    "group": "operators",
+    "title": "BUT - inhibitor",
+    "file": "examples/ex_007_but.py",
+    "module": "examples.ex_007_but"
+  },
+  {
+    "id": 8,
+    "group": "operators",
+    "title": "HOWEVER - preserve unresolved contradiction",
+    "file": "examples/ex_008_however.py",
+    "module": "examples.ex_008_however"
+  },
+  {
+    "id": 9,
+    "group": "operators",
+    "title": "WHEREAS - comparison",
+    "file": "examples/ex_009_whereas.py",
+    "module": "examples.ex_009_whereas"
+  },
+  {
+    "id": 10,
+    "group": "operators",
+    "title": "ALTHOUGH - qualification",
+    "file": "examples/ex_010_although.py",
+    "module": "examples.ex_010_although"
+  },
+  {
+    "id": 11,
+    "group": "operators",
+    "title": "THEN - authorised propagation",
+    "file": "examples/ex_011_then.py",
+    "module": "examples.ex_011_then"
+  },
+  {
+    "id": 12,
+    "group": "operators",
+    "title": "SO - consequence proposal",
+    "file": "examples/ex_012_so.py",
+    "module": "examples.ex_012_so"
+  },
+  {
+    "id": 13,
+    "group": "operators",
+    "title": "SO_THAT - objective projection",
+    "file": "examples/ex_013_so_that.py",
+    "module": "examples.ex_013_so_that"
+  },
+  {
+    "id": 14,
+    "group": "operators",
+    "title": "OTHERWISE - fresh fallback authorisation",
+    "file": "examples/ex_014_otherwise.py",
+    "module": "examples.ex_014_otherwise"
+  },
+  {
+    "id": 15,
+    "group": "operators",
+    "title": "IF_NOT - negated predicate",
+    "file": "examples/ex_015_if_not.py",
+    "module": "examples.ex_015_if_not"
+  },
+  {
+    "id": 16,
+    "group": "operators",
+    "title": "EVEN_IF - invariant under perturbation",
+    "file": "examples/ex_016_even_if.py",
+    "module": "examples.ex_016_even_if"
+  },
+  {
+    "id": 17,
+    "group": "operators",
+    "title": "THEREFORE - governed consolidation",
+    "file": "examples/ex_017_therefore.py",
+    "module": "examples.ex_017_therefore"
+  },
+  {
+    "id": 18,
+    "group": "operators",
+    "title": "UNTIL - terminal boundary",
+    "file": "examples/ex_018_until.py",
+    "module": "examples.ex_018_until"
+  },
+  {
+    "id": 25,
+    "group": "governance",
+    "title": "Independent RSQS thresholds",
+    "file": "examples/ex_025_rsqs.py",
+    "module": "examples.ex_025_rsqs"
+  },
+  {
+    "id": 26,
+    "group": "governance",
+    "title": "Modification with re-evaluation",
+    "file": "examples/ex_026_repair.py",
+    "module": "examples.ex_026_repair"
+  },
+  {
+    "id": 29,
+    "group": "governance",
+    "title": "Higher authority cannot be overridden",
+    "file": "examples/ex_029_authority_conflict.py",
+    "module": "examples.ex_029_authority_conflict"
+  },
+  {
+    "id": 32,
+    "group": "ssh",
+    "title": "SSH clone failure and approved fallback",
+    "file": "examples/ex_032_transport_fallback.py",
+    "module": "examples.ex_032_transport_fallback"
+  },
+  {
+    "id": 33,
+    "group": "ssh",
+    "title": "SSH host identity verification",
+    "file": "examples/ex_033_host_identity.py",
+    "module": "examples.ex_033_host_identity"
+  },
+  {
+    "id": 47,
+    "group": "meta_intelligence",
+    "title": "Agreement is not independent evidence",
+    "file": "examples/ex_047_model_consensus.py",
+    "module": "examples.ex_047_model_consensus"
+  },
+  {
+    "id": 55,
+    "group": "education",
+    "title": "Educational explanation and sufficiency",
+    "file": "examples/ex_055_scaffold.py",
+    "module": "examples.ex_055_scaffold"
+  },
+  {
+    "id": 74,
+    "group": "experiments",
+    "title": "Original paper exhaustive finite oracle",
+    "file": "examples/ex_074_oracle_grid.py",
+    "module": "examples.ex_074_oracle_grid"
+  }
+]

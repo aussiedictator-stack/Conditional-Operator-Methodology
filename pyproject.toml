@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=61", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "adamson-ibt"
+version = "1.0.0"
+description = "Finite conditional operator and governance reference library"
+readme = "README.md"
+requires-python = ">=3.9"
+license = {file = "LICENSE.txt"}
+authors = [{name = "Greg Adamson, Adamson Research Institute"}]
+dependencies = []
+
+[project.urls]
+Repository = "https://github.com/aussiedictator-stack/Conditional-Operator-Methodology"
+
+[project.scripts]
+adamson-ibt = "adamson_ibt.__main__:main"
+
+[tool.setuptools]
+packages = ["adamson_ibt"]
+license-files = ["LICENSE.txt", "NOTICE.txt", "COMMERCIAL-LICENSE.md"]
+
+[tool.setuptools.package-data]
+adamson_ibt = ["pricing.json"]

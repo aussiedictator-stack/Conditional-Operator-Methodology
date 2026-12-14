@@ -1,0 +1,58 @@
+{
+  "version": "2026-12-14",
+  "currency": "AUD",
+  "status": "indicative_not_binding",
+  "term_months": 12,
+  "student": 0,
+  "independent_noncommercial_research": 0,
+  "size_rates": [
+    {
+      "max_people": 1,
+      "rate": 499
+    },
+    {
+      "max_people": 10,
+      "rate": 750
+    },
+    {
+      "max_people": 50,
+      "rate": 1500
+    },
+    {
+      "max_people": 250,
+      "rate": 2500
+    },
+    {
+      "max_people": 1000,
+      "rate": 3500
+    },
+    {
+      "max_people": null,
+      "rate": 5000
+    }
+  ],
+  "sector_floor": {
+    "business": 0,
+    "government": 5000,
+    "advanced_ai": 10000
+  },
+  "quote_only_sectors": [
+    "global_ai",
+    "whole_government"
+  ],
+  "deployment_minimum": {
+    "internal": 0,
+    "government_decision": 50000,
+    "human_approval": 100000,
+    "autonomous_ai": 100000,
+    "major_ai": 250000,
+    "foundation_model": 500000
+  },
+  "quote_only_deployments": [
+    "redistribution",
+    "hosted_platform",
+    "cross_agency"
+  ],
+  "calculation": "max(seats * max(size_rate, sector_floor), deployment_minimum); separate written agreement required",
+  "tax": "Excluded; applicable taxes determined in agreement"
+}
